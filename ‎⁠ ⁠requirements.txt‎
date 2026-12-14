@@ -1,4 +1,2 @@
-python-telegram-bot
-httpx
-python-dotenv
-
+aiogram==3.13.1
+asyncpg==0.29.0
